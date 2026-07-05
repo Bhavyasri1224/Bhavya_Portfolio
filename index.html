@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavyasri J | Cybersecurity & IoT Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Bhavyasri J - Computer Science student specializing in Internet of Things (IoT) and Cybersecurity. Exploring SOC analysis, Ethical Hacking, and Pen Testing.">
+    <meta name="keywords" content="Bhavyasri J, Portfolio, Cybersecurity, IoT, Blockchain, SOC Analyst, Ethical Hacking, Penetration Testing, Python, Java">
+    <meta name="author" content="Bhavyasri J">
+    
+    <!-- OpenGraph Metadata -->
+    <meta property="og:title" content="Bhavyasri J | Cybersecurity & IoT Portfolio">
+    <meta property="og:description" content="Explore my projects, education timeline, and skills in cybersecurity, IoT, and database systems.">
+    <meta property="og:type" content="website">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Project Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- --- Header & Navigation --- -->
+    <header>
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <i class="fas fa-terminal"></i>BHAVYASRI<span class="logo-dot">_</span>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#creative">Extracurriculars</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- --- Hero Section --- -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <br><span class="glow-text-cyan">Bhavyasri J</span></h1>
+                <div class="hero-subtitle">
+                    <span id="typingText"></span><span class="typing-cursor">|</span>
+                </div>
+                <p class="hero-desc">
+                    Specializing in Internet of Things (IoT) and Cybersecurity. Passionate about Ethical Hacking, Penetration Testing, and building resilient systems to protect organizations from evolving cyber threats.
+                </p>
+                
+                <div class="hero-socials">
+                    <a href="http://www.linkedin.com/in/%20bhavyasri-snsinstitutions" target="_blank" aria-label="LinkedIn" class="social-icon">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/Bhavyasri1224" target="_blank" aria-label="GitHub" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:bjaisankaran@gmail.com" aria-label="Email" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+917397048128" aria-label="Phone" class="social-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </a>
+                </div>
+                
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-project-diagram"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-frame">
+                        <img src="avatar.jpg" alt="Bhavyasri J" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- About Me Section --- -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">About <span class="glow-text-cyan">Me</span></h2>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-bio">
+                        I'm a computer science student specializing in the Internet of Things (IoT) and Cybersecurity. I have a strong interest in Ethical Hacking and Penetration Testing, and I'm passionate about exploring the world of cybersecurity. 
+                    </p>
+                    <p>
+                        I enjoy combining creativity with technology to build innovative and practical solutions. I believe in continuous learning and constantly work on improving my technical skills through projects and hands-on experience. 
+                    </p>
+                    <div class="career-goal-card glass-panel">
+                        <h3><i class="fas fa-crosshairs"></i> Career Goal</h3>
+                        <p>My goal is to become a skilled SOC (Security Operations Center) Analyst, specializing in detecting, analyzing, and responding to cyber threats. I aim to continuously enhance my cybersecurity expertise and contribute to building secure and resilient digital systems.</p>
+                    </div>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="stat-number">8.83</div>
+                        <div class="stat-label">Engineering CGPA</div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon"><i class="fas fa-shield-halved"></i></div>
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Security Projects</div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Internships Done</div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Certificates Earned</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Education Section --- -->
+    <section id="education" class="section-padding" style="background: rgba(255, 255, 255, 0.01);">
+        <div class="container">
+            <h2 class="section-title">Education <span class="glow-text-purple">Timeline</span></h2>
+            
+            <div class="education-timeline">
+                <!-- College -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <h3 class="timeline-title">SNS College of Engineering</h3>
+                            <span class="timeline-year">2024 - 2028</span>
+                        </div>
+                        <p class="timeline-subtitle">BE - CSE (IoT & Cybersecurity including Blockchain Technology)</p>
+                        <p class="timeline-grade"><i class="fas fa-chart-line"></i> CGPA: 8.83 / 10.0</p>
+                    </div>
+                </div>
+                
+                <!-- 12th Grade -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <h3 class="timeline-title">Mother Theresa Public School</h3>
+                            <span class="timeline-year">HSC Secondary</span>
+                        </div>
+                        <p class="timeline-subtitle">12th Standard Board Education</p>
+                        <p class="timeline-grade"><i class="fas fa-percent"></i> Percentage: 78%</p>
+                    </div>
+                </div>
+                
+                <!-- 10th Grade -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <h3 class="timeline-title">Eternal Light Public School</h3>
+                            <span class="timeline-year">SSLC Secondary</span>
+                        </div>
+                        <p class="timeline-subtitle">10th Standard Board Education</p>
+                        <p class="timeline-grade"><i class="fas fa-percent"></i> Percentage: 87%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Technical Skills Section --- -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Technical <span class="glow-text-cyan">Skills</span></h2>
+            
+            <div class="skills-grid">
+                <!-- Programming -->
+                <div class="skill-category glass-panel">
+                    <div class="skill-category-header">
+                        <i class="fas fa-code skill-category-icon"></i>
+                        <h3 class="skill-category-title">Programming</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                
+                <!-- Cybersecurity -->
+                <div class="skill-category glass-panel">
+                    <div class="skill-category-header">
+                        <i class="fas fa-user-shield skill-category-icon"></i>
+                        <h3 class="skill-category-title">Cybersecurity</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Kali Linux</span>
+                        <span class="skill-tag">Burp Suite</span>
+                        <span class="skill-tag">Nmap</span>
+                        <span class="skill-tag">Wireshark</span>
+                        <span class="skill-tag">Network Scanning</span>
+                        <span class="skill-tag">Penetration Testing</span>
+                    </div>
+                </div>
+                
+                <!-- Tools -->
+                <div class="skill-category glass-panel">
+                    <div class="skill-category-header">
+                        <i class="fas fa-screwdriver-wrench skill-category-icon"></i>
+                        <h3 class="skill-category-title">Tools & Systems</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Kali Linux OS</span>
+                        <span class="skill-tag">Wireshark Tool</span>
+                        <span class="skill-tag">Canva Designer</span>
+                        <span class="skill-tag">Nmap Audit</span>
+                    </div>
+                </div>
+                
+                <!-- Database -->
+                <div class="skill-category glass-panel">
+                    <div class="skill-category-header">
+                        <i class="fas fa-database skill-category-icon"></i>
+                        <h3 class="skill-category-title">Database</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">SQL Queries</span>
+                        <span class="skill-tag">Database Design</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="skill-category glass-panel">
+                    <div class="skill-category-header">
+                        <i class="fas fa-language skill-category-icon"></i>
+                        <h3 class="skill-category-title">Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">English</span>
+                        <span class="skill-tag">Telugu</span>
+                        <span class="skill-tag">Tamil</span>
+                        <span class="skill-tag">Kannada</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Projects Section --- -->
+    <section id="projects" class="section-padding" style="background: rgba(255, 255, 255, 0.01);">
+        <div class="container">
+            <h2 class="section-title">Projects <span class="glow-text-cyan">Showcase</span></h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-panel">
+                    <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3 class="project-title">Vulnerability Assessment</h3>
+                    <p class="project-desc">Audited target infrastructure using scanning tools to discover open ports, misconfigurations, and software vulnerabilities. Drafted structured risk reports recommending critical patches and system updates.</p>
+                    <div class="project-tags">
+                        <span class="project-meta-tag">Nmap</span>
+                        <span class="project-meta-tag">Kali Linux</span>
+                        <span class="project-meta-tag">Nessus</span>
+                    </div>
+                    <a href="https://github.com/Bhavyasri1224" target="_blank" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card glass-panel">
+                    <div class="project-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3 class="project-title">Phishing Email Detection</h3>
+                    <p class="project-desc">Designed a model prototype to analyze email headers, body content, and external link syntax. Extracts security indicators to flag deceptive messaging patterns and phishing attempts.</p>
+                    <div class="project-tags">
+                        <span class="project-meta-tag">Python</span>
+                        <span class="project-meta-tag">Regular Expressions</span>
+                        <span class="project-meta-tag">NLP</span>
+                    </div>
+                    <a href="https://github.com/Bhavyasri1224" target="_blank" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card glass-panel">
+                    <div class="project-icon"><i class="fas fa-key"></i></div>
+                    <h3 class="project-title">API Security Risk Analysis</h3>
+                    <p class="project-desc">Inspected RESTful endpoints for authorization cracks, payload injection, and parameter tampering in alignment with the OWASP Top 10 API Security standard.</p>
+                    <div class="project-tags">
+                        <span class="project-meta-tag">Burp Suite</span>
+                        <span class="project-meta-tag">Postman</span>
+                        <span class="project-meta-tag">OWASP API</span>
+                    </div>
+                    <a href="https://github.com/Bhavyasri1224" target="_blank" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="project-card glass-panel">
+                    <div class="project-icon"><i class="fas fa-user-doctor"></i></div>
+                    <h3 class="project-title">Medzora: Doctor-Patient AI</h3>
+                    <p class="project-desc">Created a clinical chatbot application. Simplifies medical report terminology for patients and helps doctors organize patient summaries and appointment slots using conversational AI.</p>
+                    <div class="project-tags">
+                        <span class="project-meta-tag">Python</span>
+                        <span class="project-meta-tag">AI API</span>
+                        <span class="project-meta-tag">HTML/CSS</span>
+                    </div>
+                    <a href="https://github.com/Bhavyasri1224" target="_blank" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="project-card glass-panel">
+                    <div class="project-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 class="project-title">Edupath AI: Learning Pathway</h3>
+                    <p class="project-desc">Builds customized learning curriculum maps based on career goals and user assessments. Generates logical milestones, reading materials, and mini test quizzes.</p>
+                    <div class="project-tags">
+                        <span class="project-meta-tag">Generative AI</span>
+                        <span class="project-meta-tag">Java/Python</span>
+                        <span class="project-meta-tag">MySQL</span>
+                    </div>
+                    <a href="https://github.com/Bhavyasri1224" target="_blank" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Internship & Experience Section --- -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Internship <span class="glow-text-purple">Experience</span></h2>
+            
+            <div class="internships-box glass-panel">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="corizo">
+                        <span>Corizo</span> <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="tab-btn" data-tab="futureinterns">
+                        <span>FutureInterns</span> <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="tab-btn" data-tab="adventure">
+                        <span>Adventure Tech</span> <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="tabs-content">
+                    <!-- Corizo Panel -->
+                    <div class="tab-panel active" id="corizo">
+                        <h3 class="company-title">Cybersecurity Intern</h3>
+                        <div class="company-meta">
+                            <span class="company-duration"><i class="far fa-calendar-alt"></i> 30 Days</span>
+                            <span><i class="fas fa-location-dot"></i> Remote</span>
+                        </div>
+                        <h4 class="learning-title">Key Learnings & Contributions:</h4>
+                        <ul class="learning-list">
+                            <li><i class="fas fa-check-double"></i> Gained hands-on experience with real-world cybersecurity tools and security testing frameworks.</li>
+                            <li><i class="fas fa-check-double"></i> Developed expertise in identifying network vulnerabilities, auditing ports, and documenting configurations.</li>
+                            <li><i class="fas fa-check-double"></i> Enhanced understanding of structured vulnerability reporting and remediation advisory writing.</li>
+                            <li><i class="fas fa-check-double"></i> Utilized Kali Linux network tools to trace traffic routes and monitor packets.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- FutureInterns Panel -->
+                    <div class="tab-panel" id="futureinterns">
+                        <h3 class="company-title">Security Research Intern</h3>
+                        <div class="company-meta">
+                            <span class="company-duration"><i class="far fa-calendar-alt"></i> 30 Days</span>
+                            <span><i class="fas fa-location-dot"></i> Remote</span>
+                        </div>
+                        <h4 class="learning-title">Key Learnings & Contributions:</h4>
+                        <ul class="learning-list">
+                            <li><i class="fas fa-check-double"></i> Explored penetration testing cycles focusing on reconnaissance and mapping target attack surfaces.</li>
+                            <li><i class="fas fa-check-double"></i> Conducted scans to find common web vulnerabilities, checking forms against SQL injection vectors.</li>
+                            <li><i class="fas fa-check-double"></i> Documented security findings and compiled summaries detailing exploit paths and severity rankings.</li>
+                            <li><i class="fas fa-check-double"></i> Investigated phishing email header indicators to parse malicious payload sources.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Adventure Tech Panel -->
+                    <div class="tab-panel" id="adventure">
+                        <h3 class="company-title">Systems & Security Intern</h3>
+                        <div class="company-meta">
+                            <span class="company-duration"><i class="far fa-calendar-alt"></i> 30 Days</span>
+                            <span><i class="fas fa-location-dot"></i> Remote / Hybrid</span>
+                        </div>
+                        <h4 class="learning-title">Key Learnings & Contributions:</h4>
+                        <ul class="learning-list">
+                            <li><i class="fas fa-check-double"></i> Conducted asset inventory scans to map device security configurations within development networks.</li>
+                            <li><i class="fas fa-check-double"></i> Studied Wireshark protocol traces, highlighting raw TCP/IP packet handshakes and anomalies.</li>
+                            <li><i class="fas fa-check-double"></i> Assisted in modeling IoT endpoint defense layers to secure smart sensors against interception.</li>
+                            <li><i class="fas fa-check-double"></i> Worked with Git and GitHub to manage version control workflows during security scripting.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Certificates & Creative Section --- -->
+    <section id="creative" class="section-padding" style="background: rgba(255, 255, 255, 0.01);">
+        <div class="container">
+            <div class="cert-creative-grid">
+                <!-- Certificates Section -->
+                <div>
+                    <h2 class="section-title" style="left:0; transform:none; margin-bottom:40px;">Credentials</h2>
+                    <div class="certs-panel glass-panel">
+                        <div class="certs-list">
+                            <div class="cert-item">
+                                <div class="cert-icon"><i class="fas fa-award"></i></div>
+                                <div class="cert-info">
+                                    <h4>Techno Workshop - IIT Madras</h4>
+                                    <p>Technical workshop and hands-on laboratory session by experts.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="cert-item">
+                                <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <div class="cert-info">
+                                    <h4>Corizo Training Completion</h4>
+                                    <p>Comprehensive training on cybersecurity methodologies.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="cert-item">
+                                <div class="cert-icon"><i class="fas fa-briefcase"></i></div>
+                                <div class="cert-info">
+                                    <h4>FutureInterns Internship Credentials</h4>
+                                    <p>Awarded for contribution to vulnerability research projects.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="cert-item">
+                                <div class="cert-icon"><i class="fas fa-file-signature"></i></div>
+                                <div class="cert-info">
+                                    <h4>Adventure Tech Internship completion</h4>
+                                    <p>Certificate of system engineering and security testing.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="cert-item">
+                                <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+                                <div class="cert-info">
+                                    <h4>Hackathon Participation</h4>
+                                    <p>Active participation in cybersecurity and IoT hackathons.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Extracurriculars / Creative Section -->
+                <div>
+                    <h2 class="section-title" style="left:0; transform:none; margin-bottom:40px;">Hobbies & Creative</h2>
+                    <div class="creative-panel glass-panel">
+                        <p class="creative-intro">
+                            Beyond binary code, I enjoy creative and artistic hobbies that challenge my precision and layout planning.
+                        </p>
+                        
+                        <div class="creative-grid">
+                            <div class="creative-card">
+                                <div class="creative-icon-box"><i class="fas fa-palette"></i></div>
+                                <div class="creative-details">
+                                    <h4>Sketching & Drawing</h4>
+                                    <p>Developing fine art sketches and layouts that nurture design vision and precision.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="creative-card">
+                                <div class="creative-icon-box"><i class="fas fa-bezier-curve"></i></div>
+                                <div class="creative-details">
+                                    <h4>Canva Poster Design</h4>
+                                    <p>Drafting graphics, banners, and layout posters for events and clubs.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="creative-card">
+                                <div class="creative-icon-box"><i class="fas fa-yarn"></i></div>
+                                <div class="creative-details">
+                                    <h4>Crochet Making</h4>
+                                    <p>Crafting patterns and designs requiring meticulous count coordinates and stitch tracking.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- --- Contact Section --- -->
+    <section id="contact" class="section-padding" style="background: rgba(255, 255, 255, 0.01);">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="glow-text-cyan">Touch</span></h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-header">
+                        <p>Feel free to reach out for internship opportunities, collaborations, or technical discussions in IoT and cybersecurity.</p>
+                    </div>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-detail-text">
+                                <h4>Email</h4>
+                                <p><a href="mailto:bjaisankaran@gmail.com">bjaisankaran@gmail.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-detail-text">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+917397048128">+91 7397048128</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon"><i class="fas fa-location-dot"></i></div>
+                            <div class="contact-detail-text">
+                                <h4>Location</h4>
+                                <p>Coimbatore, Tamil Nadu, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-panel glass-panel">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-input" placeholder="Internship Opportunity" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-input" placeholder="Hi Bhavyasri, I saw your portfolio and..." required></textarea>
+                        </div>
+                        
+                        <div id="formStatus" class="form-status"></div>
+                        
+                        <button type="submit" class="btn btn-primary" style="margin-top: 10px;">
+                            <i class="fas fa-paper-plane"></i> Send Secure Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Footer --- -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-copyright">
+                &copy; 2026 Bhavyasri J. All Rights Reserved.
+            </div>
+            
+            <div class="footer-tech">
+                <span><i class="fab fa-html5"></i> HTML5</span>
+                <span><i class="fab fa-css3-alt"></i> CSS3</span>
+                <span><i class="fab fa-js"></i> Vanilla JS</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
